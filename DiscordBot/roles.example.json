@@ -3,20 +3,20 @@
     "Assassin": null,
     "Bandit": null,
     "Cleric": null,
-    "Crossbowman": null,
+    "Crossbowman": "1584868405859848273"
     "Fighter": null,
     "Hunter": null,
     "Page": null,
     "Spearman": null,
     "Wizard (Fire/Poison)": null,
-    "Wizard (Ice/Lightning)": null
+    "Wizard (Ice/Lightning)": "1584868335315845222"
   },
   "rank": {
     "EosRanger": null,
-    "Mesonaut": null,
+    "Mesonaut": "1584868058902564905",
     "RogCaptain": null,
     "StarAdmiral": null,
-    "Stowaway": null
+    "Stowaway": "1584868188817195180"
   },
   "level": {
     "30": null,
