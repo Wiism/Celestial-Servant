@@ -1,0 +1,27 @@
+{
+  "class": {
+    "Assassin": null,
+    "Bandit": null,
+    "Cleric": null,
+    "Crossbowman": null,
+    "Fighter": null,
+    "Hunter": null,
+    "Page": null,
+    "Spearman": null,
+    "Wizard (Fire/Poison)": null,
+    "Wizard (Ice/Lightning)": null
+  },
+  "rank": {
+    "EosRanger": null,
+    "Mesonaut": null,
+    "RogCaptain": null,
+    "StarAdmiral": null,
+    "Stowaway": null
+  },
+  "level": {
+    "30": null,
+    "50": null,
+    "70": null,
+    "90": null
+  }
+}

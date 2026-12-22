@@ -1,0 +1,12 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.sqlite3*
+/DiscordBot/data/
+/DiscordBot/roles.json
+/GuildReader/output/
+/GuildReader/settings.json
+guild_members.json

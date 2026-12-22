@@ -1,0 +1,10 @@
+{
+  "guild": "Celestial",
+  "scroll_rate": 4,
+  "scroll_wait_ms": 160,
+  "corrections": {
+    "name": {},
+    "class": {},
+    "rank": {}
+  }
+}
