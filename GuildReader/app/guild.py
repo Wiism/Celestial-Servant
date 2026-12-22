@@ -1,4 +1,4 @@
-"""Windows guild reader. F8 scans with the wheel. F12 cancels and exits."""
+"""Windows and Linux guild reader. F8 scans with the wheel. F12 cancels and exits."""
 
 import sys
 import time
@@ -210,8 +210,18 @@ class Desktop:
             self.wait(0.08)
         raise ScanError("Could not confirm the guild panel after 13 frames. " + reason)
 
+    def active(self):
+        return self.u.GetForegroundWindow()
+
+    def move(self, point):
+        if not self.u.SetCursorPos(*point):
+            raise ScanError("Cannot move the pointer to the roster.")
+
+    def tick(self, sign):
+        self.u.mouse_event(0x0800, 0, 0, 120 * sign, 0)
+
     def begin(self):
-        self.window = self.u.GetForegroundWindow()
+        self.window = self.active()
         self.box = None
         self.target = None
         panel = self.capture()
@@ -219,10 +229,17 @@ class Desktop:
         self.original = self.pointer()
         x, y, w, h = self.box
         self.target = (x + round(w * 570 / 622), y + round(h * 428 / 654))
-        if not self.u.SetCursorPos(*self.target):
-            raise ScanError("Cannot move the pointer to the roster.")
+        self.check_focus_before_move()
+        self.move(self.target)
         self.wait(0.1)
         return self.capture()
+
+    def check_focus_before_move(self):
+        if self.active() != self.window:
+            raise ScanError("Window focus changed.")
+
+    def poll(self):
+        self.app.processEvents()
 
     def wait(self, seconds):
         until = time.monotonic() + seconds
@@ -242,7 +259,7 @@ class Desktop:
             if i:
                 self.wait(gap)
             self.check()
-            self.u.mouse_event(0x0800, 0, 0, 120 * sign, 0)
+            self.tick(sign)
         self.wait(delay - (ticks - 1) * gap)
         reason = "No readable roster"
         for attempt in range(10):
@@ -288,10 +305,10 @@ class Desktop:
     def restore(self):
         if (
             self.target
-            and self.u.GetForegroundWindow() == self.window
+            and self.active() == self.window
             and self.pointer() == self.target
         ):
-            self.u.SetCursorPos(*self.original)
+            self.move(self.original)
         self.target = None
 
 
@@ -354,20 +371,38 @@ def traverse(desktop, scan):
         pace = min(delay, 0.065)
 
 
-def main():
-    import winsound
+def notify(success):
+    if sys.platform == "win32":
+        import winsound
 
+        winsound.MessageBeep(winsound.MB_OK if success else winsound.MB_ICONEXCLAMATION)
+
+
+def main():
     home = ROOT.parent
     cfg = settings(home)
     if not cfg.get("guild"):
         raise ValueError("Set the guild name in settings.json.")
-    desktop = Desktop()
+    if sys.platform.startswith("linux"):
+        from mint_x11 import X11
+
+        class LinuxDesktop(X11, Desktop):
+            cancel = Cancelled
+
+        desktop = LinuxDesktop()
+        if "--probe" in sys.argv:
+            desktop.probe()
+            return
+    elif sys.platform == "win32":
+        desktop = Desktop()
+    else:
+        raise SystemExit("Use Windows or Linux with X11.")
     print("Guild Reader   |   F8 Scan   |   F12 Exit")
     print(
         "Open the Guild tab on the primary display and keep the mouse still during scans."
     )
     while True:
-        desktop.app.processEvents()
+        desktop.poll()
         if desktop.pressed(0x7B):
             return
         if not desktop.pressed(0x77):
@@ -384,9 +419,9 @@ def main():
             return
         except Exception as error:
             print(f"Scan not saved. {error} Previous roster unchanged.", flush=True)
-            winsound.MessageBeep(winsound.MB_ICONEXCLAMATION)
+            notify(False)
         else:
-            winsound.MessageBeep(winsound.MB_OK)
+            notify(True)
         print("Ready. F8 scan, F12 exit.")
         while desktop.pressed(0x77):
             if desktop.pressed(0x7B):

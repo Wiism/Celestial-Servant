@@ -5,7 +5,7 @@ import os
 import re
 from collections import Counter
 from dataclasses import dataclass
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -27,10 +27,12 @@ def roster_path():
 def timestamp(value):
     if not isinstance(value, str):
         raise RosterError("Invalid scan timestamp.")
+    if value.endswith("Z"):
+        value = value[:-1] + "+00:00"
     t = datetime.fromisoformat(value)
     if t.tzinfo is None:
         raise RosterError("Scan timestamps must include a time zone.")
-    return t.astimezone(UTC)
+    return t.astimezone(timezone.utc)
 
 
 @dataclass(frozen=True)
@@ -60,7 +62,7 @@ class Roster:
         )
 
     def ages(self):
-        return (datetime.now(UTC) - self.scanned).total_seconds()
+        return (datetime.now(timezone.utc) - self.scanned).total_seconds()
 
     def counts(self, field):
         return Counter(getattr(p, field) for p in self.members).most_common()
@@ -136,7 +138,7 @@ def parse(d):
     if guild.casefold() != os.getenv("MAPLE_GUILD", "Celestial").strip().casefold():
         raise RosterError("Unexpected guild. Check MAPLE_GUILD and the roster file.")
     t = timestamp(d["scanned_at"])
-    if t > datetime.now(UTC) + timedelta(minutes=5):
+    if t > datetime.now(timezone.utc) + timedelta(minutes=5):
         raise RosterError("Scan time is in the future. Check the scanner clock.")
     if (
         not isinstance(d["members"], list)
