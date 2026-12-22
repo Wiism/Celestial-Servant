@@ -1,8 +1,8 @@
 {
   "guild": "Celestial",
-  "scanned_at": "2026-12-22T07:28:44.130Z",
+  "scanned_at": "2026-12-22T08:10:03.572Z",
   "member_count": 100,
-  "online_count": 30,
+  "online_count": 26,
   "members": [
     {
       "name": "Coywolf",
@@ -10,7 +10,7 @@
       "level": 53,
       "rank": "StarAdmiral",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "iRusX",
@@ -18,15 +18,7 @@
       "level": 44,
       "rank": "RogCaptain",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
-    },
-    {
-      "name": "Belchie",
-      "class": "Bandit",
-      "level": 66,
-      "rank": "EosRanger",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Nuddi",
@@ -34,7 +26,7 @@
       "level": 57,
       "rank": "EosRanger",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Amatarasu",
@@ -42,7 +34,7 @@
       "level": 56,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "EggToss",
@@ -50,7 +42,7 @@
       "level": 67,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Fishyxxx",
@@ -58,23 +50,7 @@
       "level": 52,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
-    },
-    {
-      "name": "FruitiPink",
-      "class": "Assassin",
-      "level": 53,
-      "rank": "Mesonaut",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
-    },
-    {
-      "name": "lverna",
-      "class": "Hunter",
-      "level": 40,
-      "rank": "Mesonaut",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Meowskiii",
@@ -82,7 +58,7 @@
       "level": 50,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Miism",
@@ -90,7 +66,7 @@
       "level": 38,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:12.451Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "TimeTrav3l",
@@ -98,15 +74,7 @@
       "level": 46,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:13.089Z"
-    },
-    {
-      "name": "UnskiPunski",
-      "class": "Cleric",
-      "level": 49,
-      "rank": "Mesonaut",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:13.457Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "xNik",
@@ -114,7 +82,15 @@
       "level": 49,
       "rank": "Mesonaut",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:13.826Z"
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
+    },
+    {
+      "name": "D33B",
+      "class": "Assassin",
+      "level": 57,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T08:09:31.951Z"
     },
     {
       "name": "Deathenizer",
@@ -122,7 +98,7 @@
       "level": 55,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:14.184Z"
+      "last_seen_online": "2026-12-22T08:09:32.548Z"
     },
     {
       "name": "Dunkzillla",
@@ -130,23 +106,15 @@
       "level": 41,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:14.555Z"
-    },
-    {
-      "name": "dyboaho",
-      "class": "Bandit",
-      "level": 64,
-      "rank": "Stowaway",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:15.099Z"
+      "last_seen_online": "2026-12-22T08:09:32.873Z"
     },
     {
       "name": "EllyPHANT",
       "class": "Assassin",
-      "level": 40,
+      "level": 41,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:15.456Z"
+      "last_seen_online": "2026-12-22T08:09:33.199Z"
     },
     {
       "name": "FPAcen",
@@ -154,7 +122,7 @@
       "level": 40,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:15.806Z"
+      "last_seen_online": "2026-12-22T08:09:33.530Z"
     },
     {
       "name": "Frenetico",
@@ -162,7 +130,7 @@
       "level": 56,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:16.133Z"
+      "last_seen_online": "2026-12-22T08:09:33.861Z"
     },
     {
       "name": "guru",
@@ -170,7 +138,7 @@
       "level": 73,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:16.465Z"
+      "last_seen_online": "2026-12-22T08:09:34.353Z"
     },
     {
       "name": "KnifeFish",
@@ -178,7 +146,7 @@
       "level": 49,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:16.791Z"
+      "last_seen_online": "2026-12-22T08:09:34.689Z"
     },
     {
       "name": "Moreki",
@@ -186,7 +154,15 @@
       "level": 33,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:17.121Z"
+      "last_seen_online": "2026-12-22T08:09:35.020Z"
+    },
+    {
+      "name": "MrHyde",
+      "class": "Bandit",
+      "level": 41,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T08:09:35.346Z"
     },
     {
       "name": "MrSunJuRo",
@@ -194,15 +170,15 @@
       "level": 49,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:17.459Z"
+      "last_seen_online": "2026-12-22T08:09:35.680Z"
     },
     {
       "name": "Ryncha",
       "class": "Bandit",
-      "level": 68,
+      "level": 69,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:17.965Z"
+      "last_seen_online": "2026-12-22T08:09:36.003Z"
     },
     {
       "name": "Shallowz",
@@ -210,15 +186,7 @@
       "level": 45,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:18.298Z"
-    },
-    {
-      "name": "Votann",
-      "class": "Cleric",
-      "level": 47,
-      "rank": "Stowaway",
-      "online": true,
-      "last_seen_online": "2026-12-22T07:28:18.622Z"
+      "last_seen_online": "2026-12-22T08:09:36.332Z"
     },
     {
       "name": "VyuD",
@@ -226,7 +194,7 @@
       "level": 42,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:18.946Z"
+      "last_seen_online": "2026-12-22T08:09:36.686Z"
     },
     {
       "name": "xHiei",
@@ -234,7 +202,7 @@
       "level": 55,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:19.263Z"
+      "last_seen_online": "2026-12-22T08:09:37.212Z"
     },
     {
       "name": "xSORAx",
@@ -242,7 +210,7 @@
       "level": 37,
       "rank": "Stowaway",
       "online": true,
-      "last_seen_online": "2026-12-22T07:28:19.596Z"
+      "last_seen_online": "2026-12-22T08:09:37.569Z"
     },
     {
       "name": "Sukiyaki3",
@@ -251,6 +219,14 @@
       "rank": "RogCaptain",
       "online": false,
       "last_seen_online": null
+    },
+    {
+      "name": "Belchie",
+      "class": "Bandit",
+      "level": 66,
+      "rank": "EosRanger",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
     },
     {
       "name": "MelonCake",
@@ -309,12 +285,28 @@
       "last_seen_online": null
     },
     {
+      "name": "FruitiPink",
+      "class": "Assassin",
+      "level": 53,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
       "name": "iShankAlot",
       "class": "Bandit",
       "level": 56,
       "rank": "Mesonaut",
       "online": false,
       "last_seen_online": null
+    },
+    {
+      "name": "lverna",
+      "class": "Hunter",
+      "level": 40,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
     },
     {
       "name": "joombaa",
@@ -387,6 +379,14 @@
       "rank": "Mesonaut",
       "online": false,
       "last_seen_online": null
+    },
+    {
+      "name": "UnskiPunski",
+      "class": "Cleric",
+      "level": 49,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:13.457Z"
     },
     {
       "name": "vaultmj",
@@ -469,14 +469,6 @@
       "last_seen_online": null
     },
     {
-      "name": "D33B",
-      "class": "Assassin",
-      "level": 57,
-      "rank": "Stowaway",
-      "online": false,
-      "last_seen_online": null
-    },
-    {
       "name": "DamiSofi",
       "class": "Assassin",
       "level": 35,
@@ -491,6 +483,14 @@
       "rank": "Stowaway",
       "online": false,
       "last_seen_online": null
+    },
+    {
+      "name": "dyboaho",
+      "class": "Bandit",
+      "level": 64,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:15.099Z"
     },
     {
       "name": "EmperorBello",
@@ -640,14 +640,6 @@
       "name": "MisaMisa89",
       "class": "Bandit",
       "level": 59,
-      "rank": "Stowaway",
-      "online": false,
-      "last_seen_online": null
-    },
-    {
-      "name": "MrHyde",
-      "class": "Bandit",
-      "level": 41,
       "rank": "Stowaway",
       "online": false,
       "last_seen_online": null
@@ -803,6 +795,14 @@
       "rank": "Stowaway",
       "online": false,
       "last_seen_online": null
+    },
+    {
+      "name": "Votann",
+      "class": "Cleric",
+      "level": 48,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": "2026-12-22T07:28:18.622Z"
     }
   ]
 }

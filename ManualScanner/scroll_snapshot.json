@@ -1,28 +1,28 @@
 {
   "format": "scroll_snapshot_v1",
   "world": "Zenith",
-  "exported_at": "2026-12-21T22:27:50.651Z",
+  "exported_at": "2026-12-22T08:38:24.402Z",
   "items": [
     {
-      "displayed_price": 1630000,
+      "displayed_price": 1640000,
       "id": "basil:02040801",
       "low_data": false,
       "name": "Gloves Attack Scroll: Intermediate",
-      "sales_count": 187
+      "sales_count": 188
     },
     {
-      "displayed_price": 349444,
+      "displayed_price": 350000,
       "id": "basil:02040805",
       "low_data": false,
       "name": "Gloves Magic Attack Scroll: Intermediate",
-      "sales_count": 270
+      "sales_count": 272
     },
     {
-      "displayed_price": 460000,
+      "displayed_price": 450000,
       "id": "basil:02044701",
       "low_data": false,
       "name": "Claw Attack Scroll: Intermediate",
-      "sales_count": 199
+      "sales_count": 201
     },
     {
       "displayed_price": 620000,
@@ -32,6 +32,13 @@
       "sales_count": 114
     },
     {
+      "displayed_price": 537500,
+      "id": "basil:02043301",
+      "low_data": false,
+      "name": "Dagger Attack Scroll: Intermediate",
+      "sales_count": 90
+    },
+    {
       "displayed_price": 479999,
       "id": "basil:02041021",
       "low_data": false,
@@ -39,25 +46,18 @@
       "sales_count": 101
     },
     {
-      "displayed_price": 537500,
-      "id": "basil:02043301",
-      "low_data": false,
-      "name": "Dagger Attack Scroll: Intermediate",
-      "sales_count": 89
-    },
-    {
-      "displayed_price": 150000,
+      "displayed_price": 149999,
       "id": "basil:02040313",
       "low_data": false,
       "name": "Earring LUK Scroll: Intermediate",
-      "sales_count": 298
+      "sales_count": 300
     },
     {
       "displayed_price": 299998,
       "id": "basil:02048001",
       "low_data": false,
       "name": "Pet Equip Speed Scroll: Intermediate",
-      "sales_count": 195
+      "sales_count": 190
     },
     {
       "displayed_price": 667500,
@@ -67,25 +67,25 @@
       "sales_count": 70
     },
     {
-      "displayed_price": 124998,
+      "displayed_price": 125000,
       "id": "basil:02040305",
       "low_data": false,
       "name": "Earring DEX Scroll: Intermediate",
       "sales_count": 295
     },
     {
-      "displayed_price": 138250,
+      "displayed_price": 133250,
       "id": "basil:02040309",
       "low_data": false,
       "name": "Earring INT Scroll: Intermediate",
-      "sales_count": 264
+      "sales_count": 265
     },
     {
       "displayed_price": 120000,
       "id": "basil:02040301",
       "low_data": false,
       "name": "Earring STR Scroll: Intermediate",
-      "sales_count": 303
+      "sales_count": 305
     },
     {
       "displayed_price": 416667,
@@ -102,11 +102,11 @@
       "sales_count": 104
     },
     {
-      "displayed_price": 62222,
+      "displayed_price": 62750,
       "id": "basil:02040001",
       "low_data": false,
       "name": "Hat Accuracy Scroll: Intermediate",
-      "sales_count": 510
+      "sales_count": 511
     },
     {
       "displayed_price": 242222,
@@ -116,6 +116,13 @@
       "sales_count": 101
     },
     {
+      "displayed_price": 192500,
+      "id": "basil:02040705",
+      "low_data": false,
+      "name": "Shoes Speed Scroll: Intermediate",
+      "sales_count": 127
+    },
+    {
       "displayed_price": 600000,
       "id": "basil:02040800",
       "low_data": false,
@@ -123,11 +130,11 @@
       "sales_count": 29
     },
     {
-      "displayed_price": 192500,
-      "id": "basil:02040705",
+      "displayed_price": 99999,
+      "id": "basil:02044702",
       "low_data": false,
-      "name": "Shoes Speed Scroll: Intermediate",
-      "sales_count": 126
+      "name": "Claw Attack Scroll: Greater",
+      "sales_count": 204
     },
     {
       "displayed_price": 340000,
@@ -137,32 +144,32 @@
       "sales_count": 58
     },
     {
-      "displayed_price": 99999,
-      "id": "basil:02044702",
-      "low_data": false,
-      "name": "Claw Attack Scroll: Greater",
-      "sales_count": 202
-    },
-    {
-      "displayed_price": 152500,
+      "displayed_price": 152534,
       "id": "basil:02048000",
       "low_data": false,
       "name": "Pet Equip Speed Scroll: Lesser",
-      "sales_count": 179
+      "sales_count": 177
     },
     {
-      "displayed_price": 165833,
+      "displayed_price": 166666,
       "id": "basil:02041020",
       "low_data": false,
       "name": "Cape LUK Scroll: Lesser",
-      "sales_count": 120
+      "sales_count": 121
     },
     {
-      "displayed_price": 60000,
+      "displayed_price": 55277,
       "id": "basil:02040518",
       "low_data": false,
       "name": "Overall Armor LUK Scroll: Greater",
-      "sales_count": 308
+      "sales_count": 310
+    },
+    {
+      "displayed_price": 50000,
+      "id": "basil:02040707",
+      "low_data": false,
+      "name": "Shoes Speed Scroll: Chaos",
+      "sales_count": 377
     },
     {
       "displayed_price": 852778,
@@ -172,25 +179,18 @@
       "sales_count": 19
     },
     {
-      "displayed_price": 50000,
-      "id": "basil:02040707",
+      "displayed_price": 227500,
+      "id": "basil:02044401",
       "low_data": false,
-      "name": "Shoes Speed Scroll: Chaos",
-      "sales_count": 376
+      "name": "Polearm Attack Scroll: Intermediate",
+      "sales_count": 111
     },
     {
       "displayed_price": 120000,
       "id": "basil:02040806",
       "low_data": false,
       "name": "Gloves Magic Attack Scroll: Greater",
-      "sales_count": 118
-    },
-    {
-      "displayed_price": 227500,
-      "id": "basil:02044401",
-      "low_data": false,
-      "name": "Polearm Attack Scroll: Intermediate",
-      "sales_count": 110
+      "sales_count": 119
     },
     {
       "displayed_price": 92500,
@@ -204,7 +204,7 @@
       "id": "basil:02040514",
       "low_data": false,
       "name": "Overall Armor INT Scroll: Greater",
-      "sales_count": 323
+      "sales_count": 321
     },
     {
       "displayed_price": 483333,
@@ -239,7 +239,7 @@
       "id": "basil:02040704",
       "low_data": false,
       "name": "Shoes Speed Scroll: Lesser",
-      "sales_count": 463
+      "sales_count": 474
     },
     {
       "displayed_price": 129999,
@@ -253,7 +253,7 @@
       "id": "basil:02040510",
       "low_data": false,
       "name": "Overall Armor DEX Scroll: Greater",
-      "sales_count": 291
+      "sales_count": 293
     },
     {
       "displayed_price": 193444,
@@ -267,7 +267,7 @@
       "id": "basil:02044301",
       "low_data": false,
       "name": "Spear Attack Scroll: Intermediate",
-      "sales_count": 92
+      "sales_count": 91
     },
     {
       "displayed_price": 500000,
@@ -277,11 +277,11 @@
       "sales_count": 22
     },
     {
-      "displayed_price": 40861,
+      "displayed_price": 39499,
       "id": "basil:02040506",
       "low_data": false,
       "name": "Overall Armor STR Scroll: Greater",
-      "sales_count": 276
+      "sales_count": 281
     },
     {
       "displayed_price": 59300,
@@ -298,25 +298,25 @@
       "sales_count": 74
     },
     {
-      "displayed_price": 410000,
+      "displayed_price": 400000,
       "id": "basil:02041017",
       "low_data": false,
       "name": "Cape INT Scroll: Intermediate",
-      "sales_count": 19
+      "sales_count": 20
     },
     {
       "displayed_price": 35000,
       "id": "basil:02048005",
       "low_data": false,
       "name": "Pet Equip Jump Scroll: Intermediate",
-      "sales_count": 211
+      "sales_count": 213
     },
     {
       "displayed_price": 63500,
       "id": "basil:02043302",
       "low_data": false,
       "name": "Dagger Attack Scroll: Greater",
-      "sales_count": 114
+      "sales_count": 115
     },
     {
       "displayed_price": 504444,
@@ -337,7 +337,7 @@
       "id": "basil:02040706",
       "low_data": false,
       "name": "Shoes Speed Scroll: Greater",
-      "sales_count": 344
+      "sales_count": 342
     },
     {
       "displayed_price": 170000,
@@ -347,6 +347,13 @@
       "sales_count": 29
     },
     {
+      "displayed_price": 99500,
+      "id": "basil:02040504",
+      "low_data": false,
+      "name": "Overall Armor STR Scroll: Lesser",
+      "sales_count": 48
+    },
+    {
       "displayed_price": 35000,
       "id": "basil:02040709",
       "low_data": false,
@@ -354,25 +361,18 @@
       "sales_count": 174
     },
     {
-      "displayed_price": 99999,
-      "id": "basil:02040504",
-      "low_data": false,
-      "name": "Overall Armor STR Scroll: Lesser",
-      "sales_count": 46
-    },
-    {
       "displayed_price": 13000,
       "id": "basil:02040000",
       "low_data": false,
       "name": "Hat Accuracy Scroll: Lesser",
-      "sales_count": 332
+      "sales_count": 334
     },
     {
-      "displayed_price": 9000,
+      "displayed_price": 8944,
       "id": "basil:02040002",
       "low_data": false,
       "name": "Hat Accuracy Scroll: Greater",
-      "sales_count": 566
+      "sales_count": 572
     },
     {
       "displayed_price": 66500,
@@ -417,11 +417,11 @@
       "sales_count": 68
     },
     {
-      "displayed_price": 97750,
+      "displayed_price": 104000,
       "id": "basil:02040901",
       "low_data": false,
       "name": "Shield DEF Scroll: Intermediate",
-      "sales_count": 39
+      "sales_count": 40
     },
     {
       "displayed_price": 29999,
@@ -442,7 +442,14 @@
       "id": "basil:02048002",
       "low_data": false,
       "name": "Pet Equip Speed Scroll: Greater",
-      "sales_count": 134
+      "sales_count": 135
+    },
+    {
+      "displayed_price": 86944,
+      "id": "basil:02043702",
+      "low_data": false,
+      "name": "Wand Magic Attack Scroll: Greater",
+      "sales_count": 45
     },
     {
       "displayed_price": 144666,
@@ -450,13 +457,6 @@
       "low_data": false,
       "name": "Overall Armor DEX Scroll: Lesser",
       "sales_count": 21
-    },
-    {
-      "displayed_price": 86944,
-      "id": "basil:02043702",
-      "low_data": false,
-      "name": "Wand Magic Attack Scroll: Greater",
-      "sales_count": 44
     },
     {
       "displayed_price": 42500,
@@ -473,11 +473,18 @@
       "sales_count": 56
     },
     {
+      "displayed_price": 325000,
+      "id": "basil:02041019",
+      "low_data": false,
+      "name": "Cape INT Scroll: Chaos",
+      "sales_count": 8
+    },
+    {
       "displayed_price": 20000,
       "id": "basil:02040601",
       "low_data": false,
       "name": "Bottomwear DEF Scroll: Intermediate",
-      "sales_count": 109
+      "sales_count": 110
     },
     {
       "displayed_price": 275000,
@@ -494,18 +501,11 @@
       "sales_count": 14
     },
     {
-      "displayed_price": 350000,
-      "id": "basil:02041019",
-      "low_data": false,
-      "name": "Cape INT Scroll: Chaos",
-      "sales_count": 7
-    },
-    {
-      "displayed_price": 29999,
+      "displayed_price": 28500,
       "id": "basil:02044302",
       "low_data": false,
       "name": "Spear Attack Scroll: Greater",
-      "sales_count": 86
+      "sales_count": 87
     },
     {
       "displayed_price": 43222,
@@ -533,7 +533,14 @@
       "id": "basil:02044002",
       "low_data": false,
       "name": "Two-handed Sword Attack Scroll: Greater",
-      "sales_count": 56
+      "sales_count": 53
+    },
+    {
+      "displayed_price": 51499,
+      "id": "basil:02043101",
+      "low_data": false,
+      "name": "One-Handed Axe Attack Scroll: Intermediate",
+      "sales_count": 58
     },
     {
       "displayed_price": 44722,
@@ -550,13 +557,6 @@
       "sales_count": 31
     },
     {
-      "displayed_price": 50000,
-      "id": "basil:02043101",
-      "low_data": false,
-      "name": "One-Handed Axe Attack Scroll: Intermediate",
-      "sales_count": 57
-    },
-    {
       "displayed_price": 40000,
       "id": "basil:02040310",
       "low_data": false,
@@ -564,11 +564,11 @@
       "sales_count": 43
     },
     {
-      "displayed_price": 5650,
+      "displayed_price": 6750,
       "id": "basil:02040700",
       "low_data": false,
       "name": "Shoes Jump Scroll: Lesser",
-      "sales_count": 263
+      "sales_count": 265
     },
     {
       "displayed_price": 25000,
@@ -582,14 +582,14 @@
       "id": "basil:02040501",
       "low_data": false,
       "name": "Overall Armor DEF Scroll: Intermediate",
-      "sales_count": 112
+      "sales_count": 113
     },
     {
       "displayed_price": 11406,
       "id": "basil:02044202",
       "low_data": false,
       "name": "Two-handed Blunt Weapon Attack Scroll: Greater",
-      "sales_count": 167
+      "sales_count": 166
     },
     {
       "displayed_price": 40000,
@@ -617,14 +617,14 @@
       "id": "basil:02040502",
       "low_data": false,
       "name": "Overall Armor DEF Scroll: Greater",
-      "sales_count": 260
+      "sales_count": 261
     },
     {
       "displayed_price": 10000,
       "id": "basil:02040906",
       "low_data": false,
       "name": "Shield Accuracy Scroll: Greater",
-      "sales_count": 91
+      "sales_count": 92
     },
     {
       "displayed_price": 19777,
@@ -652,14 +652,14 @@
       "id": "basil:02040402",
       "low_data": false,
       "name": "Topwear DEF Scroll: Greater",
-      "sales_count": 184
+      "sales_count": 185
     },
     {
       "displayed_price": 4999,
       "id": "basil:02040602",
       "low_data": false,
       "name": "Bottomwear DEF Scroll: Greater",
-      "sales_count": 182
+      "sales_count": 180
     },
     {
       "displayed_price": 30000,
@@ -680,7 +680,7 @@
       "id": "basil:02043002",
       "low_data": false,
       "name": "One-Handed Sword Attack Scroll: Greater",
-      "sales_count": 91
+      "sales_count": 94
     },
     {
       "displayed_price": 49500,
@@ -718,6 +718,13 @@
       "sales_count": 52
     },
     {
+      "displayed_price": 35000,
+      "id": "basil:02044602",
+      "low_data": false,
+      "name": "Crossbow Attack Scroll: Greater",
+      "sales_count": 25
+    },
+    {
       "displayed_price": 8944,
       "id": "basil:02048004",
       "low_data": false,
@@ -729,14 +736,7 @@
       "id": "basil:02043102",
       "low_data": false,
       "name": "One-Handed Axe Attack Scroll: Greater",
-      "sales_count": 79
-    },
-    {
-      "displayed_price": 31667,
-      "id": "basil:02044602",
-      "low_data": false,
-      "name": "Crossbow Attack Scroll: Greater",
-      "sales_count": 23
+      "sales_count": 80
     },
     {
       "displayed_price": 51000,
@@ -760,18 +760,18 @@
       "sales_count": 5
     },
     {
+      "displayed_price": 6000,
+      "id": "basil:02040403",
+      "low_data": false,
+      "name": "Topwear DEF Scroll: Chaos",
+      "sales_count": 65
+    },
+    {
       "displayed_price": 27500,
       "id": "basil:02041027",
       "low_data": false,
       "name": "Cape Accuracy Scroll: Chaos",
       "sales_count": 15
-    },
-    {
-      "displayed_price": 6000,
-      "id": "basil:02040403",
-      "low_data": false,
-      "name": "Topwear DEF Scroll: Chaos",
-      "sales_count": 64
     },
     {
       "displayed_price": 16333,
@@ -842,6 +842,13 @@
       "low_data": false,
       "name": "Topwear MP Scroll: Greater",
       "sales_count": 24
+    },
+    {
+      "displayed_price": 20000,
+      "id": "basil:02040609",
+      "low_data": false,
+      "name": "Bottomwear MP Scroll: Intermediate",
+      "sales_count": 5
     },
     {
       "displayed_price": 8000,
@@ -916,7 +923,7 @@
     {
       "displayed_price": 3000000,
       "id": "basil:02040803",
-      "low_data": true,
+      "low_data": false,
       "name": "Gloves Attack Scroll: Chaos",
       "sales_count": 1
     },
@@ -961,13 +968,6 @@
       "low_data": true,
       "name": "Bow Attack Scroll: Lesser",
       "sales_count": 2
-    },
-    {
-      "displayed_price": 17500,
-      "id": "basil:02040609",
-      "low_data": true,
-      "name": "Bottomwear MP Scroll: Intermediate",
-      "sales_count": 4
     },
     {
       "displayed_price": 69999,
@@ -1033,5 +1033,5 @@
       "sales_count": 1
     }
   ],
-  "skipped": 11
+  "skipped": 13
 }
