@@ -1,0 +1,15 @@
+{
+  "green_above_percent": 10,
+  "hotkeys": {
+    "lower_threshold": "f3",
+    "raise_threshold": "f4",
+    "reload_prices": "f7",
+    "toggle_overlay": "f9",
+    "save_capture": "f10",
+    "exit": "f12",
+    "mode": "f1",
+    "session": "f2",
+    "reset": "f5",
+    "balance": "f6"
+  }
+}

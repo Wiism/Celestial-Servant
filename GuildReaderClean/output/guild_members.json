@@ -1,0 +1,808 @@
+{
+  "guild": "Celestial",
+  "scanned_at": "2026-12-22T07:28:44.130Z",
+  "member_count": 100,
+  "online_count": 30,
+  "members": [
+    {
+      "name": "Coywolf",
+      "class": "Bandit",
+      "level": 53,
+      "rank": "StarAdmiral",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "iRusX",
+      "class": "Assassin",
+      "level": 44,
+      "rank": "RogCaptain",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Belchie",
+      "class": "Bandit",
+      "level": 66,
+      "rank": "EosRanger",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Nuddi",
+      "class": "Bandit",
+      "level": 57,
+      "rank": "EosRanger",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Amatarasu",
+      "class": "Assassin",
+      "level": 56,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "EggToss",
+      "class": "Assassin",
+      "level": 67,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Fishyxxx",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 52,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "FruitiPink",
+      "class": "Assassin",
+      "level": 53,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "lverna",
+      "class": "Hunter",
+      "level": 40,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Meowskiii",
+      "class": "Assassin",
+      "level": 50,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "Miism",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 38,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:12.451Z"
+    },
+    {
+      "name": "TimeTrav3l",
+      "class": "Assassin",
+      "level": 46,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:13.089Z"
+    },
+    {
+      "name": "UnskiPunski",
+      "class": "Cleric",
+      "level": 49,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:13.457Z"
+    },
+    {
+      "name": "xNik",
+      "class": "Assassin",
+      "level": 49,
+      "rank": "Mesonaut",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:13.826Z"
+    },
+    {
+      "name": "Deathenizer",
+      "class": "Bandit",
+      "level": 55,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:14.184Z"
+    },
+    {
+      "name": "Dunkzillla",
+      "class": "Page",
+      "level": 41,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:14.555Z"
+    },
+    {
+      "name": "dyboaho",
+      "class": "Bandit",
+      "level": 64,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:15.099Z"
+    },
+    {
+      "name": "EllyPHANT",
+      "class": "Assassin",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:15.456Z"
+    },
+    {
+      "name": "FPAcen",
+      "class": "Wizard (Fire/Poison)",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:15.806Z"
+    },
+    {
+      "name": "Frenetico",
+      "class": "Assassin",
+      "level": 56,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:16.133Z"
+    },
+    {
+      "name": "guru",
+      "class": "Assassin",
+      "level": 73,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:16.465Z"
+    },
+    {
+      "name": "KnifeFish",
+      "class": "Bandit",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:16.791Z"
+    },
+    {
+      "name": "Moreki",
+      "class": "Spearman",
+      "level": 33,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:17.121Z"
+    },
+    {
+      "name": "MrSunJuRo",
+      "class": "Bandit",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:17.459Z"
+    },
+    {
+      "name": "Ryncha",
+      "class": "Bandit",
+      "level": 68,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:17.965Z"
+    },
+    {
+      "name": "Shallowz",
+      "class": "Bandit",
+      "level": 45,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:18.298Z"
+    },
+    {
+      "name": "Votann",
+      "class": "Cleric",
+      "level": 47,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:18.622Z"
+    },
+    {
+      "name": "VyuD",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 42,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:18.946Z"
+    },
+    {
+      "name": "xHiei",
+      "class": "Bandit",
+      "level": 55,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:19.263Z"
+    },
+    {
+      "name": "xSORAx",
+      "class": "Bandit",
+      "level": 37,
+      "rank": "Stowaway",
+      "online": true,
+      "last_seen_online": "2026-12-22T07:28:19.596Z"
+    },
+    {
+      "name": "Sukiyaki3",
+      "class": "Assassin",
+      "level": 56,
+      "rank": "RogCaptain",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "MelonCake",
+      "class": "Bandit",
+      "level": 36,
+      "rank": "EosRanger",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Shpagetti",
+      "class": "Cleric",
+      "level": 32,
+      "rank": "EosRanger",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "BavidDlaine",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 56,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Cardoon",
+      "class": "Spearman",
+      "level": 59,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "ChrysesYo",
+      "class": "Spearman",
+      "level": 63,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "DazeyFox",
+      "class": "Assassin",
+      "level": 44,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Falin",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 46,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "iShankAlot",
+      "class": "Bandit",
+      "level": 56,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "joombaa",
+      "class": "Assassin",
+      "level": 57,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Ksana",
+      "class": "Bandit",
+      "level": 44,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "MakaMuaaka",
+      "class": "Bandit",
+      "level": 58,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Mangoster",
+      "class": "Assassin",
+      "level": 45,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Maram",
+      "class": "Bandit",
+      "level": 57,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Nocter",
+      "class": "Assassin",
+      "level": 50,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Olivhia",
+      "class": "Page",
+      "level": 45,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "ReemPriest",
+      "class": "Cleric",
+      "level": 54,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "RyeBreadGuy",
+      "class": "Fighter",
+      "level": 31,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "vaultmj",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 30,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "WoelfeB",
+      "class": "Cleric",
+      "level": 43,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "xTeener",
+      "class": "Hunter",
+      "level": 46,
+      "rank": "Mesonaut",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "9Sec",
+      "class": "Page",
+      "level": 48,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Aetedic",
+      "class": "Hunter",
+      "level": 36,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Aexisap",
+      "class": "Bandit",
+      "level": 46,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Auax",
+      "class": "Bandit",
+      "level": 54,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "BarnAgain",
+      "class": "Crossbowman",
+      "level": 37,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Cabbageon",
+      "class": "Cleric",
+      "level": 35,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Cisk",
+      "class": "Bandit",
+      "level": 43,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "D33B",
+      "class": "Assassin",
+      "level": 57,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "DamiSofi",
+      "class": "Assassin",
+      "level": 35,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "DrHarsha",
+      "class": "Spearman",
+      "level": 48,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "EmperorBello",
+      "class": "Spearman",
+      "level": 38,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Epherion",
+      "class": "Hunter",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "farukk",
+      "class": "Spearman",
+      "level": 66,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "FinAssassin",
+      "class": "Assassin",
+      "level": 36,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Forwardi",
+      "class": "Assassin",
+      "level": 47,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "genericdoll",
+      "class": "Cleric",
+      "level": 48,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "iKazeRyuuga",
+      "class": "Spearman",
+      "level": 36,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "lMoveFast",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "lneedmoneyz",
+      "class": "Spearman",
+      "level": 41,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Kahlua",
+      "class": "Bandit",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Karubin",
+      "class": "Bandit",
+      "level": 43,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Kezea",
+      "class": "Hunter",
+      "level": 30,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "kimbabkim",
+      "class": "Spearman",
+      "level": 55,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Lepiota",
+      "class": "Bandit",
+      "level": 36,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "LilacLoaf",
+      "class": "Crossbowman",
+      "level": 32,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "lulutuotuo",
+      "class": "Wizard (Fire/Poison)",
+      "level": 48,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Mangotje",
+      "class": "Assassin",
+      "level": 46,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "MelancholyRo",
+      "class": "Hunter",
+      "level": 32,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "MisaMisa89",
+      "class": "Bandit",
+      "level": 59,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "MrHyde",
+      "class": "Bandit",
+      "level": 41,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Nocive",
+      "class": "Assassin",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "OnePen",
+      "class": "Bandit",
+      "level": 59,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Opium",
+      "class": "Assassin",
+      "level": 52,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "PiKaTro",
+      "class": "Cleric",
+      "level": 42,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "PoleDanc3r",
+      "class": "Spearman",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Poiverna",
+      "class": "Fighter",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Purchief",
+      "class": "Bandit",
+      "level": 52,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Raigon",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 38,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "rebelsoul",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 36,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Robix",
+      "class": "Crossbowman",
+      "level": 38,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "RyguyEli",
+      "class": "Wizard (Ice/Lightning)",
+      "level": 49,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "SonLevi",
+      "class": "Fighter",
+      "level": 33,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Supply",
+      "class": "Wizard (Fire/Poison)",
+      "level": 46,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Swinubs",
+      "class": "Hunter",
+      "level": 34,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "TimQ",
+      "class": "Bandit",
+      "level": 61,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "TrinityBlade",
+      "class": "Fighter",
+      "level": 45,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Ulquiohime",
+      "class": "Assassin",
+      "level": 40,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "UniclerBulba",
+      "class": "Wizard (Fire/Poison)",
+      "level": 35,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    },
+    {
+      "name": "Vacuna",
+      "class": "Fighter",
+      "level": 53,
+      "rank": "Stowaway",
+      "online": false,
+      "last_seen_online": null
+    }
+  ]
+}

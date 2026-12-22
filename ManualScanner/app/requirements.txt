@@ -1,0 +1,5 @@
+dxcam==0.3.0
+keyboard
+numpy
+opencv-python
+PySide6-Essentials
