@@ -1,8 +1,0 @@
-{
-  "world": "Zenith",
-  "minimum_discount_percent": 25,
-  "refresh_minutes": 60,
-  "max_cache_minutes": 120,
-  "unit_price_mode": "single",
-  "infer_gold_greater": true
-}
